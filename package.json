@@ -1,0 +1,7 @@
+{
+  "name": "kaamklick",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KaamKlick: Telegram bot and website for Indian job seekers",
+  "engines": { "node": ">=18" }
+}
